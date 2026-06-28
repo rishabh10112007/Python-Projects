@@ -69,7 +69,7 @@ while True:
             details=student_records[student_id]
             print(f"Student ID: {student_id}, Name: {details['name']}, Age: {details['age']}, Marks: {details['marks']}")
         else:
-            print("Student ID not found.")
+            print("Student ID and record not found.")
     elif choice==6:
         print("Exiting the Student Record Management System. Goodbye!")
         break
